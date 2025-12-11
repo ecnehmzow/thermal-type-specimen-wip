@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_6" data-name="Layer 6" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1310.44 687.05">
+  <defs>
+    <style>
+      .cls-1 {
+        letter-spacing: 0em;
+      }
+
+      .cls-2 {
+        letter-spacing: 0em;
+      }
+
+      .cls-3 {
+        font-family: Thermal-TnTxIt, 'Thermal VF';
+        font-variation-settings: 'wght' 100, 'opsz' 100;
+      }
+
+      .cls-3, .cls-4, .cls-5, .cls-6, .cls-7, .cls-8, .cls-9 {
+        fill: #0b2945;
+      }
+
+      .cls-3, .cls-6, .cls-7, .cls-9 {
+        font-style: italic;
+      }
+
+      .cls-3, .cls-9 {
+        font-size: 53.83px;
+      }
+
+      .cls-10 {
+        fill: none;
+        stroke: #0b2945;
+        stroke-linecap: round;
+        stroke-miterlimit: 10;
+        stroke-width: 3px;
+      }
+
+      .cls-11 {
+        letter-spacing: 0em;
+      }
+
+      .cls-4 {
+        font-family: Thermal-RgTx, 'Thermal VF';
+      }
+
+      .cls-4, .cls-5, .cls-8 {
+        font-size: 44.86px;
+      }
+
+      .cls-4, .cls-7 {
+        font-variation-settings: 'wght' 400, 'opsz' 100;
+      }
+
+      .cls-12 {
+        letter-spacing: 0em;
+      }
+
+      .cls-13 {
+        letter-spacing: 0em;
+      }
+
+      .cls-14 {
+        letter-spacing: 0em;
+      }
+
+      .cls-15 {
+        letter-spacing: 0em;
+      }
+
+      .cls-5 {
+        font-family: Thermal-BlkTx, 'Thermal VF';
+        font-variation-settings: 'wght' 900, 'opsz' 100;
+      }
+
+      .cls-16 {
+        letter-spacing: 0em;
+      }
+
+      .cls-17 {
+        letter-spacing: 0em;
+      }
+
+      .cls-6 {
+        font-family: Thermal-RgHdIt, 'Thermal VF';
+        font-variation-settings: 'wght' 400, 'opsz' 500;
+      }
+
+      .cls-6, .cls-7 {
+        font-size: 71.91px;
+      }
+
+      .cls-18 {
+        letter-spacing: -.1em;
+      }
+
+      .cls-19 {
+        letter-spacing: -.1em;
+      }
+
+      .cls-20 {
+        letter-spacing: -.07em;
+      }
+
+      .cls-21 {
+        letter-spacing: -.07em;
+      }
+
+      .cls-22 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-23 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-24 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-25 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-26 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-27 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-28 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-29 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-30 {
+        letter-spacing: -.03em;
+      }
+
+      .cls-31 {
+        letter-spacing: -.03em;
+      }
+
+      .cls-32 {
+        letter-spacing: -.03em;
+      }
+
+      .cls-33 {
+        letter-spacing: 0em;
+      }
+
+      .cls-34 {
+        letter-spacing: 0em;
+      }
+
+      .cls-7 {
+        font-family: Thermal-RgTxIt, 'Thermal VF';
+      }
+
+      .cls-35 {
+        letter-spacing: 0em;
+      }
+
+      .cls-36 {
+        letter-spacing: 0em;
+      }
+
+      .cls-37 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-38 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-39 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-40 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-41 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-42 {
+        letter-spacing: 0em;
+      }
+
+      .cls-43 {
+        letter-spacing: 0em;
+      }
+
+      .cls-44 {
+        letter-spacing: 0em;
+      }
+
+      .cls-45 {
+        letter-spacing: 0em;
+      }
+
+      .cls-46 {
+        letter-spacing: 0em;
+      }
+
+      .cls-47 {
+        letter-spacing: 0em;
+      }
+
+      .cls-48 {
+        letter-spacing: 0em;
+      }
+
+      .cls-49 {
+        letter-spacing: 0em;
+      }
+
+      .cls-50 {
+        letter-spacing: 0em;
+      }
+
+      .cls-51 {
+        letter-spacing: 0em;
+      }
+
+      .cls-52 {
+        letter-spacing: .01em;
+      }
+
+      .cls-53 {
+        letter-spacing: .02em;
+      }
+
+      .cls-54 {
+        letter-spacing: 0em;
+      }
+
+      .cls-55 {
+        letter-spacing: 0em;
+      }
+
+      .cls-56 {
+        letter-spacing: 0em;
+      }
+
+      .cls-57 {
+        letter-spacing: 0em;
+      }
+
+      .cls-8 {
+        font-family: Thermal-BdTx, 'Thermal VF';
+      }
+
+      .cls-8, .cls-9 {
+        font-variation-settings: 'wght' 700, 'opsz' 100;
+      }
+
+      .cls-58 {
+        letter-spacing: 0em;
+      }
+
+      .cls-9 {
+        font-family: Thermal-BdTxIt, 'Thermal VF';
+      }
+    </style>
+  </defs>
+  <text class="cls-6" transform="translate(410.45 117.75)"><tspan class="cls-19" x="0" y="0">L</tspan><tspan class="cls-38" x="30.35" y="0">’</tspan><tspan class="cls-30" x="43.43" y="0">H</tspan><tspan x="95.57" y="0">e</tspan><tspan class="cls-28" x="122.03" y="0">u</tspan><tspan class="cls-22" x="157.84" y="0">r</tspan><tspan x="184.01" y="0">e e</tspan><tspan class="cls-13" x="251.32" y="0">s</tspan><tspan class="cls-26" x="274.47" y="0">p</tspan><tspan class="cls-56" x="307.7" y="0">a</tspan><tspan x="342.14" y="0">gn</tspan><tspan class="cls-41" x="410.38" y="0">o</tspan><tspan class="cls-11" x="439.79" y="0">le</tspan></text>
+  <text class="cls-8" transform="translate(730.81 207.09)"><tspan class="cls-47" x="0" y="0">M</tspan><tspan class="cls-42" x="41.81" y="0">a</tspan><tspan class="cls-25" x="63.97" y="0">u</tspan><tspan class="cls-16" x="91.51" y="0">r</tspan><tspan class="cls-45" x="110.4" y="0">i</tspan><tspan class="cls-52" x="124.53" y="0">c</tspan><tspan x="145.07" y="0">e R</tspan><tspan class="cls-39" x="207.07" y="0">a</tspan><tspan x="229.18" y="0">vel</tspan></text>
+  <text class="cls-3" transform="translate(208.99 249.15)"><tspan class="cls-18" x="0" y="0">L</tspan><tspan class="cls-21" x="21.96" y="0">’</tspan><tspan class="cls-49" x="26.81" y="0">e</tspan><tspan class="cls-36" x="45.97" y="0">n</tspan><tspan class="cls-44" x="74.34" y="0">f</tspan><tspan class="cls-37" x="87.9" y="0">an</tspan><tspan x="140.23" y="0">t </tspan><tspan class="cls-24" x="168.7" y="0">e</tspan><tspan class="cls-17" x="187.22" y="0">t les </tspan><tspan class="cls-36" x="276.09" y="0">s</tspan><tspan class="cls-34" x="291.86" y="0">o</tspan><tspan class="cls-55" x="311.67" y="0">r</tspan><tspan class="cls-46" x="332.67" y="0">t</tspan><tspan class="cls-48" x="347.79" y="0">i</tspan><tspan x="362.43" y="0">l</tspan><tspan class="cls-54" x="374.6" y="0">è</tspan><tspan class="cls-12" x="394.25" y="0">g</tspan><tspan x="416.1" y="0">es</tspan></text>
+  <text class="cls-4" transform="translate(730.81 344.36)"><tspan class="cls-14" x="0" y="0">C</tspan><tspan x="28.71" y="0">l</tspan><tspan class="cls-42" x="41.31" y="0">a</tspan><tspan class="cls-35" x="62.17" y="0">u</tspan><tspan x="88.28" y="0">de </tspan><tspan class="cls-53" x="141.66" y="0">D</tspan><tspan class="cls-57" x="173.02" y="0">e</tspan><tspan x="193.7" y="0">b</tspan><tspan class="cls-33" x="216.35" y="0">u</tspan><tspan x="242.41" y="0">s</tspan><tspan class="cls-57" x="261.88" y="0">s</tspan><tspan x="281.62" y="0">y</tspan></text>
+  <text class="cls-9" transform="translate(278.32 352.49)"><tspan class="cls-44" x="0" y="0">L</tspan><tspan class="cls-1" x="28.96" y="0">a </tspan><tspan class="cls-31" x="68.2" y="0">M</tspan><tspan class="cls-44" x="114.23" y="0">e</tspan><tspan x="135.6" y="0">r</tspan></text>
+  <text class="cls-5" transform="translate(832.38 518.03)"><tspan x="0" y="0">P</tspan><tspan class="cls-58" x="31.62" y="0">a</tspan><tspan class="cls-16" x="55.71" y="0">r</tspan><tspan class="cls-35" x="76.08" y="0">i</tspan><tspan class="cls-29" x="91.15" y="0">s</tspan><tspan class="cls-16" x="110.98" y="0">, </tspan><tspan class="cls-25" x="131.97" y="0">F</tspan><tspan class="cls-51" x="159.16" y="0">r</tspan><tspan class="cls-58" x="179.39" y="0">a</tspan><tspan class="cls-47" x="203.48" y="0">n</tspan><tspan class="cls-52" x="233.4" y="0">c</tspan><tspan class="cls-40" x="254.52" y="0">e</tspan><tspan x="276.24" y="0">.</tspan></text>
+  <text class="cls-7" transform="translate(281.17 614.99)"><tspan class="cls-32" x="0" y="0">M</tspan><tspan class="cls-2" x="59.76" y="0">a </tspan><tspan class="cls-30" x="108.37" y="0">M</tspan><tspan class="cls-43" x="167.98" y="0">e</tspan><tspan class="cls-23" x="193.44" y="0">r</tspan><tspan x="220.04" y="0">e </tspan><tspan class="cls-27" x="260.6" y="0">l</tspan><tspan class="cls-20" x="276.71" y="0">’</tspan><tspan class="cls-50" x="285.48" y="0">o</tspan><tspan class="cls-15" x="315.46" y="0">y</tspan><tspan class="cls-2" x="348.97" y="0">e</tspan></text>
+  <path class="cls-10" d="M497.44,535.47c17.71-12.18,232.67-237.81,247.94-297.74"/>
+  <path class="cls-10" d="M471.98,327.46c6.64,35.34,255.04,104.97,292.21,50.84"/>
+  <path class="cls-10" d="M957.89,386.6c54.94-31.97,320.99,72.5,201.45,118.99"/>
+  <path class="cls-10" d="M1057.51,466.85c19.92-35.42,150.32-248.88,0-268.97"/>
+  <path class="cls-10" d="M194.16,237.73c-36.53,37.63-19.92,385.14,70.84,359.73"/>
+  <path class="cls-10" d="M487.48,140.33s139.46,73.05,220.26,57.56"/>
+</svg>

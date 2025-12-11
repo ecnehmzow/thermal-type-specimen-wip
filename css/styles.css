@@ -1,0 +1,329 @@
+html {
+    box-sizing:border-box;
+}
+
+*, *:before, *:after {
+    box-sizing:inherit;
+}
+
+img {
+    max-width: 100%;
+}
+.container{
+display: grid;
+grid-template-columns: 1fr;
+}
+
+.header{
+    position: relative;
+    background-color:#134074;
+    padding: 0 0 10px 0;
+    margin-top: -1em;
+    margin-left: -1em;
+    margin-right: -2em;
+
+}
+
+.title {
+font-family: "thermal-variable", sans-serif;
+font-variation-settings: "opsz" 800, "wght" 700;
+font-size:6.5em;
+text-align: center;
+color: white;
+margin-bottom: -.005em;
+}
+
+.title-line{
+float: left;
+height: 10px;
+width: 102%;
+background-color: #8da9c4;
+margin-left: -2em;
+margin-bottom: 4em;
+}
+
+a{
+color: white;
+font-family: "thermal-variable",sans-serif;
+font-variation-settings: 'wght' 400, 'opsz' 100;
+font-size: 20px;
+text-decoration: none;
+}
+a.citation{
+    color: #134074;
+font-family: "thermal-variable",sans-serif;
+font-variation-settings: 'wght' 400, 'opsz' 100;
+font-size: 20px;
+text-decoration: underline;
+}
+.horizontal-list {
+    list-style-type: none;
+}
+
+
+.horizontal-list-item {
+    display: inline-block;
+}
+
+.intro-bold-open{
+font-size: 25px;
+}
+.intro-line{
+float: left;
+height: 10px;
+width: 875px;
+background-color: #8da9c4;
+margin-left: -2em;
+}
+
+.intro-link {
+    align-items: center;
+}
+
+.display-line{
+float: left;
+height: 10px;
+width: 750px;
+background-color: #8da9c4;
+margin-left: -2em;
+}
+
+.display-link {
+    align-items: center;
+}
+
+.body-line{
+float: left;
+height: 10px;
+width: 550px;
+background-color: #8da9c4;
+margin-left: -2em;
+}
+.body-link {
+    align-items: center;
+}
+
+.experiment-line{
+float: left;
+height: 10px;
+width: 450px;
+background-color: #8da9c4;
+margin-left: -2em;
+}
+.experiment-link {
+    align-items: center;
+}
+
+
+p{
+font-family: "thermal-variable",sans-serif; 
+font-size: 18px;
+color: #134074;
+padding: 0 0 0.5em 0;
+}
+
+.source-title{
+font-size: 20px;
+padding: .5em 0 .5em 0;
+}
+
+.source-title-line{
+height: 8px;
+width: 102vw;
+background-color: #134074;
+align-items: left;
+margin-left: 0;
+margin-left: -2em;
+}
+.body-text{
+
+    column-count: 2;
+    column-gap: 2em;
+    break-inside: avoid;
+    padding: 0.5em;
+
+}
+
+.thermal-text-1{
+    font-family: "thermal-variable",sans-serif;
+    font-variation-settings: 'wght' 800, 'opsz' 100;
+    font-size: 78px;
+    margin-top: -5px;
+    padding-top: 10px;
+    margin-bottom: -50px;
+}
+.thermal-text-reverse-1{
+    font-family: "thermal-variable",sans-serif;
+    font-variation-settings: 'wght' 300, 'opsz' 100;
+    font-size: 42px;
+    padding-top: 10px;
+    margin-bottom: -10px;
+}
+
+.thermal-text-2{
+    font-family: "thermal-variable",sans-serif;
+    font-variation-settings: 'wght' 700, 'opsz' 100;
+    font-size: 65px;
+    margin-top: -5px;
+    margin-bottom: -40px;
+}
+
+.thermal-text-reverse-2{
+    font-family: "thermal-variable",sans-serif;
+    font-variation-settings: 'wght' 400, 'opsz' 100;
+    font-size: 48px;
+    margin-top: -1px;
+    margin-bottom: -30px;
+}
+
+.thermal-text-3{
+    font-family: "thermal-variable",sans-serif;
+    font-variation-settings: 'wght' 400, 'opsz' 100;
+    font-size: 48px;
+    margin-top: -5px;
+    margin-bottom: -30px;
+}
+
+.thermal-text-reverse-3{
+    font-family: "thermal-variable",sans-serif;
+    font-variation-settings: 'wght' 400, 'opsz' 100;
+    font-size: 48px;
+    margin-top: -5px;
+    margin-bottom: -30px;
+}
+
+.thermal-text-4{
+    font-family: "thermal-variable",sans-serif;
+    font-variation-settings: 'wght' 400, 'opsz' 100;
+    font-size: 48px;
+    margin-top: -1px;
+    margin-bottom: -30px;
+}
+
+.thermal-text-reverse-4{
+    font-family: "thermal-variable",sans-serif;
+    font-variation-settings: 'wght' 700, 'opsz' 100;
+    font-size: 65px;
+    margin-top: -5px;
+    margin-bottom: -40px;
+}
+
+.thermal-text-5{
+    font-family: "thermal-variable",sans-serif;
+    font-variation-settings: 'wght' 300, 'opsz' 100;
+    font-size: 42px;
+    margin-top: -1px;
+    margin-bottom: -10px;
+}
+
+.thermal-text-reverse-5{
+    font-family: "thermal-variable",sans-serif;
+    font-variation-settings: 'wght' 800, 'opsz' 100;
+    font-size: 78px;
+    margin-top: -5px;
+    margin-bottom: -50px;
+}
+
+.text-widths-styles{
+column-count: 2;
+break-inside: avoid;
+}
+
+.thermal-infinite-carousel{
+margin: 100px auto;
+margin-left: -10px;
+max-width:60%;
+border: 5px solid transparent;
+display: flex;
+overflow-x: hidden;
+margin-inline: auto;
+}
+
+.thermal-infinite-carousel::-webkit-scrollbar{
+    display: none;
+}
+
+.thermal-group{
+    display: flex;
+    height: 50px;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    gap: 1em;
+    animation: spin 10s infinite linear;
+    padding-right: 1em;
+    font-family: "thermal-variable",sans-serif;
+    font-variation-settings: 'wght' 400, 'opsz' 100;
+    font-size: 18px;
+    color:#134074;
+}
+
+.bold-thermal-scroll-1{
+    font-family: "thermal-variable",sans-serif;
+    font-variation-settings: 'wght' 700, 'opsz' 100;
+    color:#134074;
+}
+
+.bold-thermal-scroll-2{
+    font-family: "thermal-variable",sans-serif;
+    font-variation-settings: 'wght' 300, 'opsz' 900;
+    color:#134074;
+}
+
+.italic-thermal-scroll{
+font-family: "thermal-variable",sans-serif;
+font-variation-settings: 'wght' 400, 'opsz' 100;
+color:#134074; 
+}
+
+@keyframes spin {
+    from {translate: 0;}
+    to {translate: -100%;}
+} 
+
+
+.alphabet-display{
+font-family: "thermal-variable",sans-serif;
+font-variation-settings: 'wght' 400, 'opsz' 100;
+font-size: 48px;
+color:#134074;
+text-align: center;
+padding-top: 20px;
+}
+
+
+
+.thermal-card{
+flex: 0 0 5em;
+height: 5em;
+padding: 1em;
+font-size: 3rem;
+border-radius: .2em;
+text-align: center;
+align-content: center;
+}
+.music-staff{
+background-color: #8da9c4;
+margin-left: -1em;
+margin-right: -2em;
+}
+.music-bar-design{
+width: 60%;
+height: 60%;
+display: block;
+margin: 0 auto;
+}
+
+
+.footer{
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    background-color:#134074;
+    color:white;
+    font-family: "thermal-variable",sans-serif;
+    font-variation-settings: 'wght' 700, 'opsz' 100;
+    text-align: center;
+}
+
